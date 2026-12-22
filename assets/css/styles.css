@@ -147,7 +147,7 @@ a {
     color: var(--navy);
     font-size: clamp(48px, 7vw, 78px);
     line-height: 1.05;
-    letter-spacing: -4px;
+    letter-spacing: 1px;
 }
 
 .hero-role {
@@ -312,7 +312,14 @@ a {
     margin-bottom: 38px;
 }
 
-.section-heading h2,
+.section-heading h2 {
+    margin: 0;
+    color: var(--navy);
+    font-size: clamp(32px, 4vw, 44px);
+    line-height: 1.15;
+    letter-spacing: 1px;
+}
+
 .contact-grid h2 {
     margin: 0;
     color: var(--navy);
@@ -822,7 +829,7 @@ a {
     }
 
     .hero h1 {
-        letter-spacing: -2.5px;
+        letter-spacing: 1px;
     }
 
     .hero-role {
